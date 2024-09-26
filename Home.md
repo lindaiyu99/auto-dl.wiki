@@ -1,5 +1,5 @@
 # **正常操作**
-1. torrents.php 界面过滤 普通 (+原盘标签)种子，体积排序或者做种人数排序，挑一个文件较少的种子；
+1. _torrents.php_ 界面过滤 普通 (+原盘标签)种子，体积排序或者做种人数排序，挑一个文件较少的种子；
 2. 在工作机器上 cd auto-dl; http -d 'https://tracker.org/download.php?id=1234567&passkey=xxxxxxxxx'；
 3. 修改 config.sh 开头的 8 行，qbit 以及 2 下载的文件名 torrent_file，并填写重复次数 COUNT(正整数)；
 4. 切换 root 账户，su root; bash ./config.sh，如果有必要，开启 qbittorrent.sh 中的 debug_func(false改成true)；
