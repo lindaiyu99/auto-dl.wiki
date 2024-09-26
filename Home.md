@@ -1,7 +1,5 @@
 # **正常操作**
-
 ***
-
 torrents.php 界面过滤 普通 (+原盘标签)种子，体积排序或者做种人数排序，挑一个文件较少的种子；
 在工作机器上 cd auto-dl; http -d 'https://tracker.org/download.php?id=1234567&passkey=xxxxxxxxx'；
 修改 config.sh 开头的 8 行，qbit 以及 2 下载的文件名 torrent_file，并填写重复次数 COUNT(正整数)；
@@ -11,9 +9,7 @@ qbittorrent WebUI 中设置 Torrent 完成时运行外部程序 添加命令 /ho
 
 
 # **半自动**
-
 ***
-
 自己使用 mknod "torrent-name" c 1 3创建字符设备文件；
 执行正常操作中的 5, 6，并暂停种子；
 修改 config.sh 中的 qbit 相关部分，重复次数 COUNT；
